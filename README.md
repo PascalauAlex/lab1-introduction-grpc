@@ -31,3 +31,4 @@ Complete the tasks and discussion questions outlined at the end of the notebook:
 1. **Bidirectional Streaming Extension:** Extend `streaming.proto` and the server/client code with a fourth RPC (`Chat(stream ChatMessage) returns (stream ChatMessage)`) where both client and server send and receive messages concurrently over one HTTP/2 connection.
 2. **Fault Handling Observation:** Stop one of the background servers mid-execution and observe the resulting `grpc.RpcError` and timeout behavior on the client.
 3. **Conceptual Review:** Answer the review questions in **Section 8** regarding `.proto` code generation, `yield` directionality, HTTP/2 framing vs. HTTP callbacks, and what changes are required to run the client and server on separate machines (leading into **Lab 1 Part 2: ngrok Tunneling**).
+
